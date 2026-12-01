@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-11-30T21:23:30+00:00",
-  "latest_actual_hour_utc": "2026-11-30 20:00:00+00",
+  "generated_utc": "2026-12-01T10:54:20+00:00",
+  "latest_actual_hour_utc": "2026-12-01 09:00:00+00",
   "curated_row_counts": {
     "dim_ba": 6,
-    "dim_date": 842,
+    "dim_date": 843,
     "dim_hour": 24,
     "dim_fuel": 8,
-    "fact_load_hour": 120096,
+    "fact_load_hour": 120240,
     "fact_fuel_mix": 906809,
-    "agg_daily_brief": 5010,
+    "agg_daily_brief": 5016,
     "dq_checks": 12
   }
 }
