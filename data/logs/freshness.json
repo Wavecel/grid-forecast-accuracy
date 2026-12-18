@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-18T05:06:52+00:00",
-  "latest_actual_hour_utc": "2026-12-18 04:00:00+00",
+  "generated_utc": "2026-12-18T11:18:03+00:00",
+  "latest_actual_hour_utc": "2026-12-18 10:00:00+00",
   "curated_row_counts": {
     "dim_ba": 6,
     "dim_date": 860,
